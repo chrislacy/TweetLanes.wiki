@@ -1,5 +1,8 @@
 Welcome to the TweetLanes wiki!
 
+### [Coding Standards](https://github.com/chrislacy/TweetLanes/wiki/Coding-Standards)
+We strive to make our code beautiful. We have chosen to follow Android's coding standards for contributors. 
+
 ### Versioning
 Releases should be numbered with the following format:
 
