@@ -9,7 +9,8 @@ The server application will need to do the following:
 4. Send notifications to Tweet Lanes using Google's Cloud Messaging platform.
 
 ## Registering a user for push notifications
-POST /api/1/register
+
+    POST /api/1/register
 
     {
       "account_type":"{twitter or adn}",
@@ -18,7 +19,8 @@ POST /api/1/register
     }
 
 ## Unregistering for push notifications
-POST /api/1/unregister
+
+    POST /api/1/unregister
 
     {
       "account_type":"{twitter or adn}",
@@ -26,19 +28,28 @@ POST /api/1/unregister
     }
 
 ## Check if push notifications are turned on for specific user
-GET /api/1/user
+
+    GET /api/1/user
 
     {
       "account_type":"{twitter or adn}",
       "username":"{username}"
     }
 
-## Get an authorized token
-POST /api/1/authorize
+## Become an authorized user
+The server will be secured by a password to keep unauthorized users from using it. The server will create and reply with a token for future requests.
+
+The implementation of the password is up to the application. It can either be a server-wide password or created per user. The goal is the open source server application will have a server-wide password.
+
+    POST /api/1/authorize
 
     {
-      "account_type":"{twitter or adn}",
-      "username":"{username}"
+      "password":"{server password}"
+    }
+
+If the password was correct the server response will look similar to below:
+    {
+      "token":"{server generated token}"
     }
 
 ## Possible HTTP Status Codes
