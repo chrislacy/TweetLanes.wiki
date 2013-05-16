@@ -1,0 +1,50 @@
+## Overview
+The number 1 requested feature from Tweet Lanes users is notifications. In version 1.6 we will introduce polling notifications. We want to go further and add push notifications, but due to the cost of running a server we are considering releasing an open source server application for our loyal users to run independently.
+
+The server application will need to do the following:
+
+1. Accept a POST request from Tweet Lanes to register for push notifications.
+2. Accept a DELETE request from Tweet Lanes to stop push notifications.
+3. Open streaming connections to Twitter and App.net for the users registered for notifications.
+4. Send notifications to Tweet Lanes using Google's Cloud Messaging platform.
+
+## Registering a user for push notifications
+POST /api/1/register
+
+    {
+      "account_type":"{twitter or adn}",
+      "username":"{usersname}",
+      "gcm_registration_id": "{GCM registration id}"
+    }
+
+## Unregistering for push notifications
+POST /api/1/unregister
+
+    {
+      "account_type":"{twitter or adn}",
+      "username":"{username}"
+    }
+
+## Check if push notifications are turned on for specific user
+GET /api/1/user
+
+    {
+      "account_type":"{twitter or adn}",
+      "username":"{username}"
+    }
+
+## Get an authorized token
+POST /api/1/authorize
+
+    {
+      "account_type":"{twitter or adn}",
+      "username":"{username}"
+    }
+
+## Possible HTTP Status Codes
+* 200 OK -- The request was successful
+* 400 Bad Request -- The request was malformed in some way.
+* 401 Unauthorized -- You are not authorized to use this server.
+* 404 Not Found -- The requested resource was not found.
+* 429 Too Many Requests -- The request could not be completed because you are making to many requests.
+* 500 Internal Server Error -- An unexpected error has occurred. Try your request again.
