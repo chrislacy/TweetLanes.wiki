@@ -13,10 +13,11 @@ The server application will need to do the following:
     POST /api/1/register
 
     {
-      "token":"{token}",
-      "account_type":"{twitter or adn}",
-      "username":"{usersname}",
-      "gcm_registration_id": "{GCM registration id}"
+      "token":"TOKEN",
+      "accounts": [
+        { "type":"TWITTER/ADN", "username":"@USERNAME" }
+      ],
+      "gcm_registration_id": "REGISTRATION_ID"
     }
 
 ## Unregistering for push notifications
@@ -24,9 +25,10 @@ The server application will need to do the following:
     POST /api/1/unregister
 
     {
-      "token":"{token}",
-      "account_type":"{twitter or adn}",
-      "username":"{username}"
+      "token":"TOKEN",
+      "accounts": [
+        { "type":"TWITTER/ADN", "username":"@USERNAME" }
+      ]
     }
 
 ## Check if push notifications are turned on for specific user
@@ -34,9 +36,10 @@ The server application will need to do the following:
     GET /api/1/user
 
     {
-      "token":"{token}",
-      "account_type":"{twitter or adn}",
-      "username":"{username}"
+      "token":"TOKEN",
+      "accounts": [
+        { "type":"TWITTER/ADN", "username":"@USERNAME" }
+      ],
     }
 
 ## Become an authorized user
@@ -47,12 +50,12 @@ The implementation of the password is up to the application. It can either be a 
     POST /api/1/authorize
 
     {
-      "password":"{server password}"
+      "password":"SERVER_PASSWORD"
     }
 
 If the password was correct the server response will look similar to below:
     {
-      "token":"{server generated token}"
+      "token":"TOKEN"
     }
 
 ## Possible HTTP Status Codes
