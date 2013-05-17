@@ -13,6 +13,7 @@ The server application will need to do the following:
     POST /api/1/register
 
     {
+      "token":"{token}",
       "account_type":"{twitter or adn}",
       "username":"{usersname}",
       "gcm_registration_id": "{GCM registration id}"
@@ -23,6 +24,7 @@ The server application will need to do the following:
     POST /api/1/unregister
 
     {
+      "token":"{token}",
       "account_type":"{twitter or adn}",
       "username":"{username}"
     }
@@ -32,6 +34,7 @@ The server application will need to do the following:
     GET /api/1/user
 
     {
+      "token":"{token}",
       "account_type":"{twitter or adn}",
       "username":"{username}"
     }
@@ -39,7 +42,7 @@ The server application will need to do the following:
 ## Become an authorized user
 The server will be secured by a password to keep unauthorized users from using it. The server will create and reply with a token for future requests.
 
-The implementation of the password is up to the application. It can either be a server-wide password or created per user. The goal is the open source server application will have a server-wide password.
+The implementation of the password is up to the application. It can either be a server-wide password or created per user. The open source server application will have a server-wide password.
 
     POST /api/1/authorize
 
