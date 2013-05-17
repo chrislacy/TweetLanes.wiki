@@ -54,6 +54,7 @@ The implementation of the password is up to the application. It can either be a 
     }
 
 If the password was correct the server response will look similar to below:
+    
     {
       "token":"TOKEN"
     }
