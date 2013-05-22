@@ -1,5 +1,3 @@
-## Beta testing
-
 Tweet Lanes posts public betas. Please download and test them and provide feedback. It's also a great way to get the newest features (possibly with a few bugs).
 
 In the past, @chrismlacy signed the APK files with the same key that the store version uses. This meant you could install over the store version. You wouldn't lose your settings and would get notifications of Play Store updates (assuming they were newer).
