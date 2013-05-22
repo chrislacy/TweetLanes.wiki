@@ -5,6 +5,8 @@ We strive to make our code beautiful. We have chosen to follow Android's coding 
 
 ### [Guide to branches](https://github.com/chrislacy/TweetLanes/wiki/Branch-Guide)
 
+### [Beta Testing](https://github.com/chrislacy/TweetLanes/wiki/Beta-Testing)
+
 ### Versioning
 Releases should be numbered with the following format:
 
