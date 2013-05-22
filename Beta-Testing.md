@@ -14,3 +14,7 @@ Going forward, @fammy (@splodn/@fam) will be signing the copies. You'll need to 
 2. Download and install the APK posted on Twitter, App.net, etc
 3. Re-setup your accounts and settings.
 4. Enjoy! If you find problems, @ mention @TweetLanes on Twitter or App.net
+
+## Release Notes
+
+Release notes are located [here](https://github.com/chrislacy/TweetLanes/blob/develop/android/client/Tweet_Lanes_Release_Notes.txt), and are hopefully up-to-date 
