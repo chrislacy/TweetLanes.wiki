@@ -54,8 +54,7 @@ Tweet Lanes uses the following open-source software:
 
 ## Usage
 
-`\android\client` contains the bulk of the code. This project is dependent on the following libraries:
-
+* `\android\client` contains the bulk of the code. This project is dependent on the following libraries:
 * `\android\libraries\SocialNetLib` - An abstracted library that interfaces with Twitter and App.net. 
 
 ## License
