@@ -13,6 +13,21 @@ Going forward, @fammy ([@splodn](https://twitter.com/splodn)/[@fam](https://alph
 3. Re-setup your accounts and settings.
 4. Enjoy! If you find problems, @ mention @TweetLanes on Twitter or App.net
 
+## Checklist before Play Store release
+**Account Basics**
+* Can you sign in with both a Twitter and ADN account?
+* Do lanes populate correctly?
+* Can you switch between accounts?
+**Display settings**
+* Can you switch themes and are they rendered correctly?
+* Can you change the font size?
+* Can you enable and disable showing the post source?
+**Notifications**
+* Can you enable notifications?
+* Do you receive notifications within 15 minutes?
+* Can you change the ringtone?
+**Other settings**
+
 ## Release Notes
 
 Release notes are located [here](https://github.com/chrislacy/TweetLanes/blob/develop/android/client/Tweet_Lanes_Release_Notes.txt), and are hopefully up-to-date 
