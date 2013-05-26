@@ -13,7 +13,9 @@ Going forward, @fammy ([@splodn](https://twitter.com/splodn)/[@fam](https://alph
 3. Re-setup your accounts and settings.
 4. Enjoy! If you find problems, @ mention @TweetLanes on Twitter or App.net
 
-## Checklist before Play Store release
+## Checklist before releasing to Play Store
+Before betas are considered stable and released to the Play Store testers should work through this checklist to verify stability and all features work as expected. Performance is still a factor and betas should be run for a few days and the checklist ran through again.
+
 **Account Basics**
 * Can you sign in with both a Twitter and ADN account?
 * Do lanes populate correctly?
@@ -30,7 +32,20 @@ Going forward, @fammy ([@splodn](https://twitter.com/splodn)/[@fam](https://alph
 * Can you change the ringtone?
 
 **Other settings**
+* Can VolScroll be disabled and re-enabled?
 
+**Posting**
+* Can you post a text status to Twitter and ADN?
+* Can you post an image from the Gallery to Twitter and ADN?
+* Can you post an image using the camera to Twitter and ADN?
+
+**Lanes**
+* Can you select one and multiple posts?
+* Can you favorite a post?
+* Can you repost (retweet) a post?
+* Can you reply to a post?
+* Can you view the discussion?
+* Can you view the Reposted/ReTweeted?
 
 ## Release Notes
 
