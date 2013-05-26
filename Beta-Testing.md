@@ -7,6 +7,10 @@ Going forward, @fammy ([@splodn](https://twitter.com/splodn)/[@fam](https://alph
 ## Downloads
 [1.1.0 Beta 2](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.0-beta2.apk)
 
+## Release Notes
+
+Release notes are located [here](https://github.com/chrislacy/TweetLanes/blob/develop/android/client/Tweet_Lanes_Release_Notes.txt), and are hopefully up-to-date 
+
 ## Install instructions
 
 **WARNING** You will lose all your settings doing this.
@@ -49,7 +53,3 @@ Before betas are considered stable and released to the Play Store testers should
 * Can you reply to a post?
 * Can you view the discussion?
 * Can you view the Reposted/ReTweeted?
-
-## Release Notes
-
-Release notes are located [here](https://github.com/chrislacy/TweetLanes/blob/develop/android/client/Tweet_Lanes_Release_Notes.txt), and are hopefully up-to-date 
