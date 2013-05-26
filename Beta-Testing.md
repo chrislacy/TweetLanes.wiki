@@ -18,15 +18,19 @@ Going forward, @fammy ([@splodn](https://twitter.com/splodn)/[@fam](https://alph
 * Can you sign in with both a Twitter and ADN account?
 * Do lanes populate correctly?
 * Can you switch between accounts?
+
 **Display settings**
 * Can you switch themes and are they rendered correctly?
 * Can you change the font size?
 * Can you enable and disable showing the post source?
+
 **Notifications**
 * Can you enable notifications?
 * Do you receive notifications within 15 minutes?
 * Can you change the ringtone?
+
 **Other settings**
+
 
 ## Release Notes
 
