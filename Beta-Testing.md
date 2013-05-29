@@ -5,7 +5,8 @@ In the past, [@chrismlacy](https://twitter.com/chrismlacy) signed the APK files 
 Going forward, @fammy ([@splodn](https://twitter.com/splodn)/[@fam](https://alpha.app.net/fam)) will be signing the copies. You'll need to follow the instructions below.
 
 ## Downloads
-[1.1.0 Beta 2](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.0-beta2.apk)
+* 2013-05-27 - Play Store Release of 1.1.1
+* 2013-05-24 - [1.1.0 Beta 2](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.0-beta2.apk)
 
 ## Release Notes
 
