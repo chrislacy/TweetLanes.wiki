@@ -55,3 +55,9 @@ Before betas are considered stable and released to the Play Store testers should
 * Can you reply to a post?
 * Can you view the discussion?
 * Can you view the Reposted/ReTweeted?
+
+**Devices**
+* Does it work on an OS 4.0.x device
+* Does it work on an OS 4.2.x device
+* Does it work on a 7" tablet
+* Does it work on a 10" tablet
