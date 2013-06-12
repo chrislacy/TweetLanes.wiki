@@ -1,10 +1,9 @@
 Tweet Lanes posts public betas. Please download and test them and provide feedback. It's also a great way to get the newest features (possibly with a few bugs).
 
-In the past, [@chrismlacy](https://twitter.com/chrismlacy) signed the APK files with the same key that the store version uses. This meant you could install over the store version. You wouldn't lose your settings and would get notifications of Play Store updates (assuming they were newer).
-
-Going forward, @fammy ([@splodn](https://twitter.com/splodn)/[@fam](https://alpha.app.net/fam)) will be signing the copies. You'll need to follow the instructions below.
+Betas are now a separate application. You can install them and test updates without breaking the store version. You'll have to setup your accounts again in the beta (the first time you install it).
 
 ## Downloads
+* 2013-06-12 - (1.1.3 Beta 1)(https://s3.amazonaws.com/TweetLanes/TweetLanes_beta_1.1.3_b1.apk)
 * 2013-06-02 - [1.1.2 Beta 2](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.2b2.apk)
 * 2013-06-01 - [1.1.2 Beta](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.2b.apk). Added custom notification times. Thanks @BlythMeister
 * 2013-05-30 - [1.1.2 Alpha](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.2a.apk). Attempt to fix issues on Android 4.0 and added Dashclock!
@@ -14,15 +13,6 @@ Going forward, @fammy ([@splodn](https://twitter.com/splodn)/[@fam](https://alph
 ## Release Notes
 
 Release notes are located [here](https://github.com/chrislacy/TweetLanes/blob/develop/android/client/Tweet_Lanes_Release_Notes.txt), and are hopefully up-to-date 
-
-## Install instructions
-
-**WARNING** You will lose all your settings doing this.
-
-1. Uninstall Tweet Lanes from the Play Store
-2. Download and install the APK posted on Twitter, App.net, etc
-3. Re-setup your accounts and settings.
-4. Enjoy! If you find problems, @ mention @TweetLanes on Twitter or App.net
 
 ## Checklist before releasing to Play Store
 Before betas are considered stable and released to the Play Store testers should work through this checklist to verify stability and all features work as expected. Performance is still a factor and betas should be run for a few days and the checklist ran through again.
