@@ -3,6 +3,7 @@ Tweet Lanes posts public betas. Please download and test them and provide feedba
 Betas are now a separate application. You can install them and test updates without breaking the store version. You'll have to setup your accounts again in the beta (the first time you install it).
 
 ## Downloads
+* 2013-06-19 - [1.1.4 Beta 3](https://s3.amazonaws.com/TweetLanes/TweetLanes_beta_1.1.4_b3.apk)
 * 2013-06-12 - [1.1.3 Beta 1](https://s3.amazonaws.com/TweetLanes/TweetLanes_beta_1.1.3_b1.apk)
 * 2013-06-02 - [1.1.2 Beta 2](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.2b2.apk)
 * 2013-06-01 - [1.1.2 Beta](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.2b.apk). Added custom notification times. Thanks @BlythMeister
