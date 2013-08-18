@@ -1,3 +1,9 @@
+## Download and install Android Studio
+
+## Clone the source from Github
+
+## Setup the Tweet Lanes project in Android Studio
+
 ## Credentials
 
 To build and use the app, you'll need to create your own Twitter application (and App.net application, if you have a developer account).
