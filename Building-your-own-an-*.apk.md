@@ -4,8 +4,8 @@ To build and use the app, you'll need to create your own Twitter application (an
 
 ### Twitter
 
-* [Create a Twitter application](https://dev.twitter.com/apps)
-* Don't worry about the callback url, just put a valid http url.
+* [Create a Twitter application](https://dev.twitter.com/apps) on the Twitter Developer site
+* For the callback URL, use http://www.tweetlanes.com/tweetlanes-auth-callback
 * Once you create it, go to it's settings.
 * Inside *Application Type*:
 
@@ -16,10 +16,8 @@ To build and use the app, you'll need to create your own Twitter application (an
 
 ### App.net
 
-App.net usage requires a similar set of steps.
+App.net usage requires a similar set of steps. You will need to be a registered App.net developer, which costs $100 per year.
 
-* [Create an App.net application](https://account.app.net/developer/app/create/)
-* Don't worry about the callback url, just put a valid http url.
-* Once you create it, go to it's settings.
-* Add the following callback URL: tweetlanes-auth-callback:///
-* Now that you have the App.net app configured, open the java file: [android/client/src/com/tweetlanes/android/Constant.java](https://github.com/chrislacy/TweetLanes/blob/master/android/client/src/com/tweetlanes/android/Constant.java) and modify your _APPDOTNET_CONSUMER_KEY_ and _APPDOTNET_CONSUMER_SECRET_ variables with the ones from your app.
+* [Create an App.net application](https://account.app.net/developer/app/create/) on the App.net developer site.
+* Set the callback URL to tweetlanes-auth-callback:///
+* Now that you have the App.net app configured, open the java file: [android/client/src/com/tweetlanes/android/Constant.java](https://github.com/chrislacy/TweetLanes/blob/master/android/client/src/com/tweetlanes/android/Constant.java) and modify your _APPDOTNET_CONSUMER_KEY_ and _APPDOTNET_CONSUMER_SECRET_ variables with the ones from your app. If you don't have an App.net developer account, just make it anything so the application compiles.
