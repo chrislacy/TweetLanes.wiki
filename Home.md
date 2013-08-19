@@ -32,7 +32,10 @@ Releases should be numbered with the following format:
 ## [Beta Testing](https://github.com/chrislacy/TweetLanes/wiki/Beta-Testing)
 
 ## Change log
-The change log is located in the source. The [master branch](https://github.com/chrislacy/TweetLanes/blob/master/android/client/Tweet_Lanes_Release_Notes.txt) has the log for what is in the Play store, the [develop branch](https://github.com/chrislacy/TweetLanes/blob/develop/android/client/Tweet_Lanes_Release_Notes.txt) contains the work in progress changes, but may not be updated yet.
+Since version 1.1.1 the change log is nested into the app itself.  You can view details of the change log by looking at the XML, The [master branch](https://github.com/chrislacy/TweetLanes/blob/master/android/libraries/TweetLanesCore/res/xml/changelog.xml) has the log for what is in the Play store, the [develop branch](https://github.com/chrislacy/TweetLanes/blob/develop/android/libraries/TweetLanesCore/res/xml/changelog.xml) contains the work in progress changes, but may not be updated yet.
+
+Versions earlier than 1.1.1 have the changes in a text file in the source. The [master branch](https://github.com/chrislacy/TweetLanes/blob/master/android/client/Tweet_Lanes_Release_Notes.txt) has the log for what is in the Play store, the [develop branch](https://github.com/chrislacy/TweetLanes/blob/develop/android/client/Tweet_Lanes_Release_Notes.txt) contains the work in progress changes, but may not be updated yet.
+
 We also strive to keep [the issues](https://github.com/chrislacy/TweetLanes/issues) updated with those reported and being worked on.
 
 ## [Building your own *.apk](https://github.com/chrislacy/TweetLanes/wiki/Building-your-own-an-*.apk)
