@@ -3,17 +3,13 @@ Tweet Lanes posts public betas. Please download and test them and provide feedba
 Betas are now a separate application. You can install them and test updates without breaking the store version. You'll have to setup your accounts again in the beta (the first time you install it).
 
 ## Downloads
-* 2013-06-19 - [1.1.4 Beta 3](https://s3.amazonaws.com/TweetLanes/TweetLanes_beta_1.1.4_b3.apk)
-* 2013-06-12 - [1.1.3 Beta 1](https://s3.amazonaws.com/TweetLanes/TweetLanes_beta_1.1.3_b1.apk)
-* 2013-06-02 - [1.1.2 Beta 2](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.2b2.apk)
-* 2013-06-01 - [1.1.2 Beta](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.2b.apk). Added custom notification times. Thanks @BlythMeister
-* 2013-05-30 - [1.1.2 Alpha](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.2a.apk). Attempt to fix issues on Android 4.0 and added Dashclock!
-* 2013-05-27 - Play Store Release of 1.1.1
-* 2013-05-24 - [1.1.0 Beta 2](https://s3.amazonaws.com/TweetLanes/TweetLanes-1.1.0-beta2.apk)
+
+We use the GitHub releases feature to show both stable and beta releases.
+Stable releases are only avaliable through the store, but betas can be downloaded [here](https://github.com/chrislacy/TweetLanes/releases)
 
 ## Release Notes
 
-Release notes are located [here](https://github.com/chrislacy/TweetLanes/blob/develop/android/client/Tweet_Lanes_Release_Notes.txt), and are hopefully up-to-date 
+Release notes are located in the app and can be found [here](https://github.com/chrislacy/TweetLanes/blob/master/android/libraries/TweetLanesCore/res/xml/changelog.xml) Each branch can therefore have it's own release notes and they are viewable within the app.  We also try and publish these on the release page when a version is cut ready for beta or store.
 
 ## Checklist before releasing to Play Store
 Before betas are considered stable and released to the Play Store testers should work through this checklist to verify stability and all features work as expected. Performance is still a factor and betas should be run for a few days and the checklist ran through again.
