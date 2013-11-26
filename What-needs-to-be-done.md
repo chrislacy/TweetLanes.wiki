@@ -17,7 +17,7 @@ There's still plenty that could be done. And that's where you come in right?
 * Make it smooth. Scrolling in Tweet Lanes is pretty janky ATM. The silky-smooth Carbon is the benchmark here.
 * Optimize the layouts. There is not nearly enough [blue](http://www.curious-creature.org/docs/android-performance-case-study-1.html) on the main feed currently.
 * ~~Username/Hashtag autocomplete.~~
-* ~~Notifications. There's a shell service in place to handle this, but I never got around to implementing it. ~~
+* ~~Notifications. There's a shell service in place to handle this, but I never got around to implementing it.~~
 * Cache tweets/users in a database.
 * Add background sync (this would likely be dependent on caching data in a database)
 * Tweetmarker support. The API component of this has been implemented in TweetMarkerAPI.java, but it needs wiring up, and likely background sync and caching of tweets needs to be implemented first.
