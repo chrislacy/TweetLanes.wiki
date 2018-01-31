@@ -10,7 +10,7 @@ When changes are made straight into master one of the maintainers will need to m
 This version is the latest (public) beta.  When we are preparing for a store release the develop branch is merged into the release and a beta is created.
 Any bug fixes found as part of beta testing should go into the release branch.  one of the maintainers will need to merge these fixes back to the develop branch.
 
-#develop
+# develop
 
 This is the next version in development.  Any changes made here will go into the next cycle.  Unless you are bug fixing something critical or a beta (which has not made it to store) then your changes should go here.
 
